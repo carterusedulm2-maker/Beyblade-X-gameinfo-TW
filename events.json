@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -8,6 +8,10 @@
     {
       "name": "B4合作據點G3 (2026-3、4月)",
       "sheet_id": "1jgw-YH4-NQ4omxhuddlHqUD5N4ZqEJMbgmxsuurHCIM"
+    },
+    {
+      "name": "Funbox門市G3 (2026-5、6月)",
+      "sheet_id": "1JlaxaYi5LxXOn2NPSbMckfnOsCsIcCkVAZjxasd_Hdw"
     },
     {
       "name": "B4合作據點G3 (2026-7、8月)",
@@ -38,6 +42,468 @@
       "id": "b4-001"
     },
     {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "桃園環球A19",
+      "phone": "03-2875934",
+      "address": "桃園市中壢區高鐵南路二段352號4樓",
+      "city": "桃園市",
+      "date": "2027-05-31",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-002"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "新光三越高雄左營",
+      "phone": "07-3469582",
+      "address": "高雄市左營區高鐵路123號5樓",
+      "city": "高雄市",
+      "date": "2027-05-31",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-003"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "桃園環球A8",
+      "phone": "03-3278279",
+      "address": "桃園市龜山區復興一路8號B1樓",
+      "city": "桃園市",
+      "date": "2027-05-30",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-004"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "遠百竹北店",
+      "phone": "03-6675649",
+      "address": "新竹縣竹北市莊敬北路18號3樓",
+      "city": "新竹縣",
+      "date": "2027-05-30",
+      "time": "14:00",
+      "capacity": 16,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-005"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "澎坊商場",
+      "phone": "06-9265490",
+      "address": "澎湖縣馬公市同和路158號3樓",
+      "city": "澎湖縣",
+      "date": "2027-05-30",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-006"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "台茂購物中心",
+      "phone": "(03)311-5514",
+      "address": "桃園市蘆竹區南崁路一段112號4樓",
+      "city": "桃園市",
+      "date": "2027-05-24",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "電話",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-007"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "潤泰南港車站店",
+      "phone": "(02)2652-9275",
+      "address": "台北市南港區忠孝東路七段369號A棟3樓",
+      "city": "台北市",
+      "date": "2027-05-24",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-008"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "中和環球購物中心",
+      "phone": "02-222-3730",
+      "address": "新北市中和區中山路三段122號3樓",
+      "city": "新北市",
+      "date": "2027-05-24",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "funbox-009"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "中和環球購物中心",
+      "phone": "02-222-3730",
+      "address": "新北市中和區中山路三段122號3樓",
+      "city": "新北市",
+      "date": "2027-05-23",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "成人(12歲以上)",
+      "notes": "",
+      "id": "funbox-010"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "中壢SOGO",
+      "phone": "(03)427-4745",
+      "address": "桃園市中壢區元化路357號9樓",
+      "city": "桃園市",
+      "date": "2027-05-23",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-011"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "站前新光",
+      "phone": "02-23312564",
+      "address": "100臺北市中正區忠孝西路一段66號8樓",
+      "city": "台北市",
+      "date": "2027-05-17",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-012"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "桃園環球A19",
+      "phone": "(03)287-5934",
+      "address": "桃園市中壢區高鐵南路二段352號4樓",
+      "city": "桃園市",
+      "date": "2027-05-17",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-013"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "樹林秀泰FUNBOX",
+      "phone": "(02)2684-5364",
+      "address": "新北市樹林區保安里樹新路40-6號4樓",
+      "city": "新北市",
+      "date": "2027-05-17",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-014"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "新店裕隆城",
+      "phone": "(02)8914-7252",
+      "address": "新北市新店區中興路三段70號3樓",
+      "city": "新北市",
+      "date": "2027-05-17",
+      "time": "13:30",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "funbox-015"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "來玩聚彰化家樂福",
+      "phone": "04-7357475",
+      "address": "彰化市金馬路2段321號2樓",
+      "city": "彰化縣",
+      "date": "2027-05-17",
+      "time": "13:30",
+      "capacity": 16,
+      "registrationMethod": "門市社群",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "funbox-016"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "來玩聚彰化家樂福",
+      "phone": "04-7357475",
+      "address": "彰化市金馬路2段321號2樓",
+      "city": "彰化縣",
+      "date": "2027-05-17",
+      "time": "15:00",
+      "capacity": 16,
+      "registrationMethod": "門市社群",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-017"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "中壢大江購物中心",
+      "phone": "03-4680277",
+      "address": "桃園市中壢區中園路二段501號2樓",
+      "city": "桃園市",
+      "date": "2027-05-16",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-018"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "遠東SOGO百貨",
+      "phone": "(02)2752-4111",
+      "address": "遠東SOGO百貨",
+      "city": "",
+      "date": "2027-05-16",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-019"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "三越南西",
+      "phone": "02-25238593",
+      "address": "臺北市中山區南京西路12號",
+      "city": "台北市",
+      "date": "2027-05-16",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-020"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "南港LaLaport",
+      "phone": "(02)2653-7606",
+      "address": "台北市南港區經貿二路131號4樓",
+      "city": "台北市",
+      "date": "2027-05-16",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "電話",
+      "category": "成人(12歲以上)",
+      "notes": "",
+      "id": "funbox-021"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "宜蘭新月",
+      "phone": "03-9324857",
+      "address": "宜蘭縣宜蘭市民權路二段38巷6號3樓",
+      "city": "宜蘭縣",
+      "date": "2027-05-10",
+      "time": "13:30",
+      "capacity": 48,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-022"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "新竹遠東",
+      "phone": "(03)525-6017",
+      "address": "新竹市東區西大路323號6樓",
+      "city": "新竹市",
+      "date": "2027-05-10",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-023"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "樹林秀泰FUNBOX",
+      "phone": "(02)2684-5363",
+      "address": "新北市樹林區保安里樹新路40-6號4樓",
+      "city": "新北市",
+      "date": "2027-05-10",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-024"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "高雄大立FUMBOX",
+      "phone": "07-2154352",
+      "address": "高雄市前金區五福三路59號5樓",
+      "city": "高雄市",
+      "date": "2027-05-10",
+      "time": "14:00",
+      "capacity": 16,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-025"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "竹北享平方",
+      "phone": "(03)667-2980",
+      "address": "新竹縣竹北市自強南路36號1樓",
+      "city": "新竹縣",
+      "date": "2027-05-10",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-026"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "板橋遠東",
+      "phone": "02-89648460",
+      "address": "新北市板橋區中山路一段152號8樓",
+      "city": "新北市",
+      "date": "2027-05-09",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-027"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "比漾廣場",
+      "phone": "02-82315042",
+      "address": "新北市中山區路一段238號5F",
+      "city": "新北市",
+      "date": "2027-05-09",
+      "time": "14:00",
+      "capacity": 24,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-028"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "潤泰南港車站店",
+      "phone": "(02)2652-9275",
+      "address": "台北市南港區忠孝東路七段369號A棟3樓",
+      "city": "台北市",
+      "date": "2027-05-09",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-029"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "新店裕隆城",
+      "phone": "(02)8914-7252",
+      "address": "新北市新店區中興路三段70號3樓",
+      "city": "新北市",
+      "date": "2027-05-04",
+      "time": "18:00",
+      "capacity": 16,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-030"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "澎坊商場",
+      "phone": "06-9265490",
+      "address": "澎湖縣馬公市同和路158號3樓",
+      "city": "澎湖縣",
+      "date": "2027-05-03",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-031"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "台南新天地",
+      "phone": "06-3030360",
+      "address": "台南市中西區西門路一段658號3樓A區",
+      "city": "台南市",
+      "date": "2027-05-02",
+      "time": "14:00",
+      "capacity": 24,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "funbox-032"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "來玩聚新屏店",
+      "phone": "08-7511727",
+      "address": "屏東縣屏東市台糖街3號2樓",
+      "city": "屏東縣",
+      "date": "2027-05-02",
+      "time": "14:00",
+      "capacity": 16,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-033"
+    },
+    {
+      "source": "Funbox門市G3 (2026-5、6月)",
+      "storeName": "遠百信義A13",
+      "phone": "(02)8786-4150",
+      "address": "台北市信義區松仁路58號5樓",
+      "city": "台北市",
+      "date": "2027-05-01",
+      "time": "14:00",
+      "capacity": 48,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-034"
+    },
+    {
       "source": "B4合作據點G3 (2026-3、4月)",
       "storeName": "漢謚玩具社",
       "phone": "0915-687-779",
@@ -49,7 +515,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-002"
+      "id": "b4-035"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -63,7 +529,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-003"
+      "id": "funbox-036"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -77,7 +543,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-004"
+      "id": "funbox-037"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -91,7 +557,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "報名及比賽地點請至1樓星潮玩旁",
-      "id": "funbox-005"
+      "id": "funbox-038"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -105,7 +571,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-006"
+      "id": "funbox-039"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -119,7 +585,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-007"
+      "id": "b4-040"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -133,7 +599,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-008"
+      "id": "b4-041"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -147,7 +613,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-009"
+      "id": "b4-042"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -161,7 +627,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-010"
+      "id": "b4-043"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -175,7 +641,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-011"
+      "id": "b4-044"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -189,7 +655,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-012"
+      "id": "b4-045"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -203,7 +669,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-013"
+      "id": "b4-046"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -217,7 +683,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-014"
+      "id": "b4-047"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -231,7 +697,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-015"
+      "id": "b4-048"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -245,7 +711,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-016"
+      "id": "b4-049"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -259,7 +725,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-017"
+      "id": "b4-050"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -273,7 +739,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-018"
+      "id": "b4-051"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -287,7 +753,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-019"
+      "id": "b4-052"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -301,7 +767,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-020"
+      "id": "b4-053"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -315,7 +781,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-021"
+      "id": "b4-054"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -329,7 +795,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-022"
+      "id": "funbox-055"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -343,7 +809,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-023"
+      "id": "funbox-056"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -357,7 +823,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-024"
+      "id": "funbox-057"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -371,7 +837,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-025"
+      "id": "funbox-058"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -385,7 +851,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-026"
+      "id": "funbox-059"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -399,7 +865,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-027"
+      "id": "funbox-060"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -413,7 +879,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-028"
+      "id": "b4-061"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -427,7 +893,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-029"
+      "id": "b4-062"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -441,7 +907,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-030"
+      "id": "b4-063"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -455,7 +921,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-031"
+      "id": "b4-064"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -469,7 +935,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-032"
+      "id": "b4-065"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -483,7 +949,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-033"
+      "id": "b4-066"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -497,7 +963,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-034"
+      "id": "b4-067"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -511,7 +977,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-035"
+      "id": "b4-068"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -525,7 +991,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-036"
+      "id": "b4-069"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -539,7 +1005,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-037"
+      "id": "b4-070"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -553,7 +1019,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-038"
+      "id": "b4-071"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -567,7 +1033,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-039"
+      "id": "b4-072"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -581,7 +1047,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-040"
+      "id": "funbox-073"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -595,7 +1061,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-041"
+      "id": "funbox-074"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -609,7 +1075,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-042"
+      "id": "funbox-075"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -623,7 +1089,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-043"
+      "id": "funbox-076"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -637,7 +1103,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-044"
+      "id": "b4-077"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -651,7 +1117,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-045"
+      "id": "b4-078"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -665,7 +1131,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-046"
+      "id": "b4-079"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -679,7 +1145,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-047"
+      "id": "b4-080"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -693,7 +1159,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-048"
+      "id": "b4-081"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -707,7 +1173,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-049"
+      "id": "b4-082"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -721,7 +1187,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-050"
+      "id": "funbox-083"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -735,7 +1201,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-051"
+      "id": "b4-084"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -749,7 +1215,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-052"
+      "id": "b4-085"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -763,7 +1229,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-053"
+      "id": "b4-086"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -777,7 +1243,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-054"
+      "id": "b4-087"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -791,7 +1257,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-055"
+      "id": "b4-088"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -805,7 +1271,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-056"
+      "id": "b4-089"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -819,7 +1285,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-057"
+      "id": "b4-090"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -833,7 +1299,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-058"
+      "id": "b4-091"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -847,7 +1313,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-059"
+      "id": "b4-092"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -861,7 +1327,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-060"
+      "id": "b4-093"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -875,7 +1341,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-061"
+      "id": "funbox-094"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -889,7 +1355,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-062"
+      "id": "funbox-095"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -903,7 +1369,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-063"
+      "id": "funbox-096"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -917,7 +1383,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-064"
+      "id": "funbox-097"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -931,7 +1397,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-065"
+      "id": "funbox-098"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -945,7 +1411,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-066"
+      "id": "b4-099"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -959,7 +1425,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-067"
+      "id": "b4-100"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -973,7 +1439,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-068"
+      "id": "b4-101"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -987,7 +1453,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-069"
+      "id": "b4-102"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1001,7 +1467,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-070"
+      "id": "b4-103"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1015,7 +1481,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-071"
+      "id": "b4-104"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1029,7 +1495,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-072"
+      "id": "b4-105"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1043,7 +1509,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-073"
+      "id": "b4-106"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1057,7 +1523,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-074"
+      "id": "b4-107"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1071,7 +1537,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-075"
+      "id": "b4-108"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1085,7 +1551,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-076"
+      "id": "b4-109"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1099,7 +1565,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-077"
+      "id": "b4-110"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1113,7 +1579,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-078"
+      "id": "funbox-111"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1127,7 +1593,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-079"
+      "id": "funbox-112"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1141,7 +1607,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-080"
+      "id": "funbox-113"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1155,7 +1621,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-081"
+      "id": "funbox-114"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1169,7 +1635,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-082"
+      "id": "funbox-115"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1183,7 +1649,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-083"
+      "id": "b4-116"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1197,7 +1663,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-084"
+      "id": "b4-117"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1211,7 +1677,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-085"
+      "id": "b4-118"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1225,7 +1691,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-086"
+      "id": "b4-119"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1239,7 +1705,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-087"
+      "id": "b4-120"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1253,7 +1719,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-088"
+      "id": "b4-121"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1267,7 +1733,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-089"
+      "id": "b4-122"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1281,7 +1747,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-090"
+      "id": "b4-123"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1295,7 +1761,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-091"
+      "id": "b4-124"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1309,7 +1775,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-092"
+      "id": "b4-125"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1323,7 +1789,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-093"
+      "id": "b4-126"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1337,7 +1803,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-094"
+      "id": "funbox-127"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1351,7 +1817,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-095"
+      "id": "funbox-128"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1365,7 +1831,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-096"
+      "id": "b4-129"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1379,7 +1845,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-097"
+      "id": "b4-130"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1393,7 +1859,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-098"
+      "id": "b4-131"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1407,7 +1873,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-099"
+      "id": "b4-132"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1421,7 +1887,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-100"
+      "id": "b4-133"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1435,7 +1901,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-101"
+      "id": "b4-134"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1449,7 +1915,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-102"
+      "id": "b4-135"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1463,7 +1929,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-103"
+      "id": "b4-136"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1477,7 +1943,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-104"
+      "id": "b4-137"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1491,7 +1957,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-105"
+      "id": "b4-138"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1505,7 +1971,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-106"
+      "id": "b4-139"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1519,7 +1985,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-107"
+      "id": "b4-140"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1533,7 +1999,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-108"
+      "id": "funbox-141"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1547,7 +2013,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-109"
+      "id": "funbox-142"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1561,7 +2027,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-110"
+      "id": "b4-143"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1575,7 +2041,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-111"
+      "id": "b4-144"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1589,7 +2055,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-112"
+      "id": "b4-145"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1603,7 +2069,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-113"
+      "id": "b4-146"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1617,7 +2083,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-114"
+      "id": "b4-147"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1631,7 +2097,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-115"
+      "id": "b4-148"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1645,7 +2111,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-116"
+      "id": "b4-149"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1659,7 +2125,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-117"
+      "id": "funbox-150"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1673,7 +2139,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-118"
+      "id": "funbox-151"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1687,7 +2153,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-119"
+      "id": "b4-152"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1701,7 +2167,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-120"
+      "id": "b4-153"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1715,7 +2181,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-121"
+      "id": "b4-154"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1729,7 +2195,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-122"
+      "id": "funbox-155"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1743,7 +2209,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-123"
+      "id": "b4-156"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1757,7 +2223,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-124"
+      "id": "b4-157"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1771,7 +2237,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-125"
+      "id": "b4-158"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1785,7 +2251,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-126"
+      "id": "b4-159"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1799,7 +2265,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-127"
+      "id": "b4-160"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1813,7 +2279,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-128"
+      "id": "b4-161"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1827,7 +2293,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-129"
+      "id": "b4-162"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1841,7 +2307,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-130"
+      "id": "b4-163"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1855,7 +2321,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-131"
+      "id": "b4-164"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1869,7 +2335,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-132"
+      "id": "funbox-165"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1883,7 +2349,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-133"
+      "id": "funbox-166"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1897,7 +2363,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-134"
+      "id": "funbox-167"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -1911,7 +2377,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-135"
+      "id": "funbox-168"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1925,7 +2391,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-136"
+      "id": "b4-169"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1939,7 +2405,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-137"
+      "id": "b4-170"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -1953,468 +2419,6 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-138"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "玩巨帝國(楊梅店)",
-      "phone": "03-4813006",
-      "address": "桃園市楊梅區梅獅路一段158號",
-      "city": "桃園市",
-      "date": "2027-03-28",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-139"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "雄大書局-鼎山店",
-      "phone": "(07)394-3135",
-      "address": "高雄市三民區鼎山街290號",
-      "city": "高雄市",
-      "date": "2027-03-28",
-      "time": "13:30",
-      "capacity": 64,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-140"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "逛逛紙牌社",
-      "phone": "0976516386",
-      "address": "高雄市苓雅區自強三路20巷1號2樓",
-      "city": "高雄市",
-      "date": "2027-03-28",
-      "time": "11:00",
-      "capacity": 64,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-141"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "玩具e哥 苑裡為公店",
-      "phone": "37775034",
-      "address": "苗栗縣苑裡鎮苑南里為公路65-2號",
-      "city": "苗栗縣",
-      "date": "2027-03-28",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-142"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "RiRiCO-集換式卡牌專賣",
-      "phone": "986948303",
-      "address": "台中市 北屯區 北屯路 288號 B1",
-      "city": "台中市",
-      "date": "2027-03-25",
-      "time": "19:30",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-143"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "漢謚玩具社",
-      "phone": "0915-687-779",
-      "address": "高雄市苓雅區中華四路244號2樓",
-      "city": "高雄市",
-      "date": "2027-03-25",
-      "time": "20:00",
-      "capacity": 64,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-144"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "周周GO玩具森林",
-      "phone": "0970-704361",
-      "address": "台北市士林區中山北路七段24號B1",
-      "city": "台北市",
-      "date": "2027-03-25",
-      "time": "18:00",
-      "capacity": 24,
-      "registrationMethod": "門市社群",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-145"
-    },
-    {
-      "source": "Funbox門市G3 (2026-3、4月)",
-      "storeName": "澎坊商場",
-      "phone": "(06)9265490",
-      "address": "澎湖縣馬公市同和路158號3樓",
-      "city": "澎湖縣",
-      "date": "2027-03-22",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "funbox-146"
-    },
-    {
-      "source": "Funbox門市G3 (2026-3、4月)",
-      "storeName": "樹林秀泰",
-      "phone": "(02)2684-5364",
-      "address": "新北市樹林區保安里樹新路40-6號4樓",
-      "city": "新北市",
-      "date": "2027-03-22",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "funbox-147"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "華泰玩具城-宜蘭旗艦店",
-      "phone": "03-9385090",
-      "address": "宜蘭市民權路一段2號",
-      "city": "宜蘭縣",
-      "date": "2027-03-22",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-148"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "華泰玩具城-宜蘭旗艦店",
-      "phone": "03-9385090",
-      "address": "宜蘭市民權路一段2號",
-      "city": "宜蘭縣",
-      "date": "2027-03-22",
-      "time": "15:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-149"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "瘋桌遊楠梓店",
-      "phone": "07-3663313",
-      "address": "高雄市楠梓區宏昌街2號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "11:00",
-      "capacity": 48,
-      "registrationMethod": "皆可",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-150"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "瘋桌遊楠梓店",
-      "phone": "07-3663313",
-      "address": "高雄市楠梓區宏昌街2號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "13:00",
-      "capacity": 48,
-      "registrationMethod": "皆可",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-151"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "聯萌",
-      "phone": "06-2620070",
-      "address": "台南市南區永成路二段600號",
-      "city": "台南市",
-      "date": "2027-03-22",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "電話",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-152"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "東東玩具城",
-      "phone": "02-25561661",
-      "address": "台北市大同區太原路54號",
-      "city": "台北市",
-      "date": "2027-03-22",
-      "time": "17:00",
-      "capacity": 48,
-      "registrationMethod": "門市社群",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-153"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "Fun學桌遊教室",
-      "phone": "0908-295-765",
-      "address": "高雄市旗山區旗文路7號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "15:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-154"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "刺客工作室",
-      "phone": "0929-876-131",
-      "address": "807高雄市三民區民族一路80號39樓之一號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "15:00",
-      "capacity": 64,
-      "registrationMethod": "皆可",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-155"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "芃芃玩具店",
-      "phone": "02-25565505",
-      "address": "北市大同區太原路100號",
-      "city": "台北市",
-      "date": "2027-03-22",
-      "time": "15:00",
-      "capacity": 16,
-      "registrationMethod": "門市社群",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-156"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "芃芃玩具店",
-      "phone": "02-25565505",
-      "address": "北市大同區太原路100號",
-      "city": "台北市",
-      "date": "2027-03-22",
-      "time": "17:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-157"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "松梅桌遊舖",
-      "phone": "07-7162220",
-      "address": "高雄市前鎮區瑞興街11號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "13:30",
-      "capacity": 16,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-158"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "檔案島",
-      "phone": "07-3136161",
-      "address": "高雄市三民區松江街35號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "11:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-159"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "卡豆生活休閒館",
-      "phone": "(07)621-9775",
-      "address": "高雄市岡山區中山北路100號",
-      "city": "高雄市",
-      "date": "2027-03-22",
-      "time": "19:00",
-      "capacity": 64,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-160"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "森森文具玩具",
-      "phone": "04-2558-9226",
-      "address": "台中市后里區成功路356號",
-      "city": "台中市",
-      "date": "2027-03-22",
-      "time": "14:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-161"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "森森文具玩具",
-      "phone": "04-2558-9226",
-      "address": "台中市后里區成功路356號",
-      "city": "台中市",
-      "date": "2027-03-22",
-      "time": "15:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-162"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "新莊佳瑪TOY WORLD",
-      "phone": "02-7730-9506",
-      "address": "新北市新莊區幸福路763號3樓",
-      "city": "新北市",
-      "date": "2027-03-22",
-      "time": "13:00",
-      "capacity": 16,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-163"
-    },
-    {
-      "source": "Funbox門市G3 (2026-3、4月)",
-      "storeName": "三越南西",
-      "phone": "(02)25238593",
-      "address": "臺北市中山區南京西路12號",
-      "city": "台北市",
-      "date": "2027-03-21",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "funbox-164"
-    },
-    {
-      "source": "Funbox門市G3 (2026-3、4月)",
-      "storeName": "彰化家樂福",
-      "phone": "(04)7357475",
-      "address": "彰化市金馬路二段321號2樓",
-      "city": "彰化縣",
-      "date": "2027-03-21",
-      "time": "13:30",
-      "capacity": 16,
-      "registrationMethod": "門市社群",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "funbox-165"
-    },
-    {
-      "source": "Funbox門市G3 (2026-3、4月)",
-      "storeName": "彰化家樂福",
-      "phone": "(04)7357475",
-      "address": "彰化市金馬路二段321號2樓",
-      "city": "彰化縣",
-      "date": "2027-03-21",
-      "time": "15:00",
-      "capacity": 16,
-      "registrationMethod": "門市社群",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "funbox-166"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "華泰玩具花蓮店",
-      "phone": "03-836-0767",
-      "address": "花蓮市和平路589巷2號",
-      "city": "花蓮縣",
-      "date": "2027-03-21",
-      "time": "13:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-167"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "華泰玩具花蓮店",
-      "phone": "03-836-0767",
-      "address": "花蓮市和平路589巷2號",
-      "city": "花蓮縣",
-      "date": "2027-03-21",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-168"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "FUN星球親子樂園",
-      "phone": "960752756",
-      "address": "台北市松山區長春路357號",
-      "city": "台北市",
-      "date": "2027-03-21",
-      "time": "15:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-169"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "童無忌玩具",
-      "phone": "O929170102",
-      "address": "彰化縣溪湖鎮彰水路三段45號",
-      "city": "彰化縣",
-      "date": "2027-03-21",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "門市社群",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-170"
-    },
-    {
-      "source": "B4合作據點G3 (2026-3、4月)",
-      "storeName": "遠翔玩具",
-      "phone": "03-9312709",
-      "address": "宜蘭縣宜蘭市健康路一段155號",
-      "city": "宜蘭縣",
-      "date": "2027-03-21",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "通常 (6~12歲)",
-      "notes": "",
       "id": "b4-171"
     },
     {
@@ -2423,7 +2427,7 @@
       "phone": "03-4813006",
       "address": "桃園市楊梅區梅獅路一段158號",
       "city": "桃園市",
-      "date": "2027-03-21",
+      "date": "2027-03-28",
       "time": "14:00",
       "capacity": 32,
       "registrationMethod": "線上",
@@ -2437,7 +2441,7 @@
       "phone": "(07)394-3135",
       "address": "高雄市三民區鼎山街290號",
       "city": "高雄市",
-      "date": "2027-03-21",
+      "date": "2027-03-28",
       "time": "13:30",
       "capacity": 64,
       "registrationMethod": "現場",
@@ -2451,13 +2455,475 @@
       "phone": "0976516386",
       "address": "高雄市苓雅區自強三路20巷1號2樓",
       "city": "高雄市",
+      "date": "2027-03-28",
+      "time": "11:00",
+      "capacity": 64,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-174"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "玩具e哥 苑裡為公店",
+      "phone": "37775034",
+      "address": "苗栗縣苑裡鎮苑南里為公路65-2號",
+      "city": "苗栗縣",
+      "date": "2027-03-28",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-175"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "RiRiCO-集換式卡牌專賣",
+      "phone": "986948303",
+      "address": "台中市 北屯區 北屯路 288號 B1",
+      "city": "台中市",
+      "date": "2027-03-25",
+      "time": "19:30",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-176"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "漢謚玩具社",
+      "phone": "0915-687-779",
+      "address": "高雄市苓雅區中華四路244號2樓",
+      "city": "高雄市",
+      "date": "2027-03-25",
+      "time": "20:00",
+      "capacity": 64,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-177"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "周周GO玩具森林",
+      "phone": "0970-704361",
+      "address": "台北市士林區中山北路七段24號B1",
+      "city": "台北市",
+      "date": "2027-03-25",
+      "time": "18:00",
+      "capacity": 24,
+      "registrationMethod": "門市社群",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-178"
+    },
+    {
+      "source": "Funbox門市G3 (2026-3、4月)",
+      "storeName": "澎坊商場",
+      "phone": "(06)9265490",
+      "address": "澎湖縣馬公市同和路158號3樓",
+      "city": "澎湖縣",
+      "date": "2027-03-22",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-179"
+    },
+    {
+      "source": "Funbox門市G3 (2026-3、4月)",
+      "storeName": "樹林秀泰",
+      "phone": "(02)2684-5364",
+      "address": "新北市樹林區保安里樹新路40-6號4樓",
+      "city": "新北市",
+      "date": "2027-03-22",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-180"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "華泰玩具城-宜蘭旗艦店",
+      "phone": "03-9385090",
+      "address": "宜蘭市民權路一段2號",
+      "city": "宜蘭縣",
+      "date": "2027-03-22",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-181"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "華泰玩具城-宜蘭旗艦店",
+      "phone": "03-9385090",
+      "address": "宜蘭市民權路一段2號",
+      "city": "宜蘭縣",
+      "date": "2027-03-22",
+      "time": "15:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-182"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "瘋桌遊楠梓店",
+      "phone": "07-3663313",
+      "address": "高雄市楠梓區宏昌街2號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "11:00",
+      "capacity": 48,
+      "registrationMethod": "皆可",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-183"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "瘋桌遊楠梓店",
+      "phone": "07-3663313",
+      "address": "高雄市楠梓區宏昌街2號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "13:00",
+      "capacity": 48,
+      "registrationMethod": "皆可",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-184"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "聯萌",
+      "phone": "06-2620070",
+      "address": "台南市南區永成路二段600號",
+      "city": "台南市",
+      "date": "2027-03-22",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "電話",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-185"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "東東玩具城",
+      "phone": "02-25561661",
+      "address": "台北市大同區太原路54號",
+      "city": "台北市",
+      "date": "2027-03-22",
+      "time": "17:00",
+      "capacity": 48,
+      "registrationMethod": "門市社群",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-186"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "Fun學桌遊教室",
+      "phone": "0908-295-765",
+      "address": "高雄市旗山區旗文路7號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "15:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-187"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "刺客工作室",
+      "phone": "0929-876-131",
+      "address": "807高雄市三民區民族一路80號39樓之一號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "15:00",
+      "capacity": 64,
+      "registrationMethod": "皆可",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-188"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "芃芃玩具店",
+      "phone": "02-25565505",
+      "address": "北市大同區太原路100號",
+      "city": "台北市",
+      "date": "2027-03-22",
+      "time": "15:00",
+      "capacity": 16,
+      "registrationMethod": "門市社群",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-189"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "芃芃玩具店",
+      "phone": "02-25565505",
+      "address": "北市大同區太原路100號",
+      "city": "台北市",
+      "date": "2027-03-22",
+      "time": "17:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-190"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "松梅桌遊舖",
+      "phone": "07-7162220",
+      "address": "高雄市前鎮區瑞興街11號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "13:30",
+      "capacity": 16,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-191"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "檔案島",
+      "phone": "07-3136161",
+      "address": "高雄市三民區松江街35號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "11:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-192"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "卡豆生活休閒館",
+      "phone": "(07)621-9775",
+      "address": "高雄市岡山區中山北路100號",
+      "city": "高雄市",
+      "date": "2027-03-22",
+      "time": "19:00",
+      "capacity": 64,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-193"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "森森文具玩具",
+      "phone": "04-2558-9226",
+      "address": "台中市后里區成功路356號",
+      "city": "台中市",
+      "date": "2027-03-22",
+      "time": "14:00",
+      "capacity": 16,
+      "registrationMethod": "線上",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-194"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "森森文具玩具",
+      "phone": "04-2558-9226",
+      "address": "台中市后里區成功路356號",
+      "city": "台中市",
+      "date": "2027-03-22",
+      "time": "15:00",
+      "capacity": 16,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-195"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "新莊佳瑪TOY WORLD",
+      "phone": "02-7730-9506",
+      "address": "新北市新莊區幸福路763號3樓",
+      "city": "新北市",
+      "date": "2027-03-22",
+      "time": "13:00",
+      "capacity": 16,
+      "registrationMethod": "現場",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-196"
+    },
+    {
+      "source": "Funbox門市G3 (2026-3、4月)",
+      "storeName": "三越南西",
+      "phone": "(02)25238593",
+      "address": "臺北市中山區南京西路12號",
+      "city": "台北市",
+      "date": "2027-03-21",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-197"
+    },
+    {
+      "source": "Funbox門市G3 (2026-3、4月)",
+      "storeName": "彰化家樂福",
+      "phone": "(04)7357475",
+      "address": "彰化市金馬路二段321號2樓",
+      "city": "彰化縣",
+      "date": "2027-03-21",
+      "time": "13:30",
+      "capacity": 16,
+      "registrationMethod": "門市社群",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "funbox-198"
+    },
+    {
+      "source": "Funbox門市G3 (2026-3、4月)",
+      "storeName": "彰化家樂福",
+      "phone": "(04)7357475",
+      "address": "彰化市金馬路二段321號2樓",
+      "city": "彰化縣",
+      "date": "2027-03-21",
+      "time": "15:00",
+      "capacity": 16,
+      "registrationMethod": "門市社群",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "funbox-199"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "華泰玩具花蓮店",
+      "phone": "03-836-0767",
+      "address": "花蓮市和平路589巷2號",
+      "city": "花蓮縣",
+      "date": "2027-03-21",
+      "time": "13:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-200"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "華泰玩具花蓮店",
+      "phone": "03-836-0767",
+      "address": "花蓮市和平路589巷2號",
+      "city": "花蓮縣",
+      "date": "2027-03-21",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-201"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "FUN星球親子樂園",
+      "phone": "960752756",
+      "address": "台北市松山區長春路357號",
+      "city": "台北市",
+      "date": "2027-03-21",
+      "time": "15:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-202"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "童無忌玩具",
+      "phone": "O929170102",
+      "address": "彰化縣溪湖鎮彰水路三段45號",
+      "city": "彰化縣",
+      "date": "2027-03-21",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "門市社群",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-203"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "遠翔玩具",
+      "phone": "03-9312709",
+      "address": "宜蘭縣宜蘭市健康路一段155號",
+      "city": "宜蘭縣",
+      "date": "2027-03-21",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "皆可",
+      "category": "通常 (6~12歲)",
+      "notes": "",
+      "id": "b4-204"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "玩巨帝國(楊梅店)",
+      "phone": "03-4813006",
+      "address": "桃園市楊梅區梅獅路一段158號",
+      "city": "桃園市",
+      "date": "2027-03-21",
+      "time": "14:00",
+      "capacity": 32,
+      "registrationMethod": "線上",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-205"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "雄大書局-鼎山店",
+      "phone": "(07)394-3135",
+      "address": "高雄市三民區鼎山街290號",
+      "city": "高雄市",
+      "date": "2027-03-21",
+      "time": "13:30",
+      "capacity": 64,
+      "registrationMethod": "現場",
+      "category": "公開 (6歲以上)",
+      "notes": "",
+      "id": "b4-206"
+    },
+    {
+      "source": "B4合作據點G3 (2026-3、4月)",
+      "storeName": "逛逛紙牌社",
+      "phone": "0976516386",
+      "address": "高雄市苓雅區自強三路20巷1號2樓",
+      "city": "高雄市",
       "date": "2027-03-21",
       "time": "11:00",
       "capacity": 64,
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-174"
+      "id": "b4-207"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2471,7 +2937,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-175"
+      "id": "b4-208"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2485,7 +2951,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-176"
+      "id": "b4-209"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2499,7 +2965,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-177"
+      "id": "b4-210"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2513,7 +2979,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-178"
+      "id": "b4-211"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2527,7 +2993,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-179"
+      "id": "funbox-212"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2541,7 +3007,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-180"
+      "id": "funbox-213"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2555,7 +3021,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-181"
+      "id": "funbox-214"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2569,7 +3035,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-182"
+      "id": "funbox-215"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2583,7 +3049,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-183"
+      "id": "funbox-216"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2597,7 +3063,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-184"
+      "id": "funbox-217"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2611,7 +3077,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-185"
+      "id": "b4-218"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2625,7 +3091,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-186"
+      "id": "b4-219"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2639,7 +3105,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-187"
+      "id": "b4-220"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2653,7 +3119,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-188"
+      "id": "b4-221"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2667,7 +3133,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-189"
+      "id": "b4-222"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2681,7 +3147,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-190"
+      "id": "b4-223"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2695,7 +3161,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-191"
+      "id": "b4-224"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2709,7 +3175,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-192"
+      "id": "b4-225"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2723,7 +3189,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-193"
+      "id": "b4-226"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2737,7 +3203,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-194"
+      "id": "b4-227"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2751,7 +3217,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-195"
+      "id": "b4-228"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2765,7 +3231,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-196"
+      "id": "b4-229"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2779,7 +3245,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-197"
+      "id": "b4-230"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2793,7 +3259,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-198"
+      "id": "b4-231"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2807,7 +3273,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-199"
+      "id": "funbox-232"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2821,7 +3287,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "報名及比賽地點請至1樓星潮玩旁",
-      "id": "funbox-200"
+      "id": "funbox-233"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2835,7 +3301,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-201"
+      "id": "funbox-234"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2849,7 +3315,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-202"
+      "id": "funbox-235"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -2863,7 +3329,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-203"
+      "id": "funbox-236"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2877,7 +3343,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-204"
+      "id": "b4-237"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2891,7 +3357,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-205"
+      "id": "b4-238"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2905,7 +3371,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-206"
+      "id": "b4-239"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2919,7 +3385,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-207"
+      "id": "b4-240"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2933,7 +3399,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-208"
+      "id": "b4-241"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2947,7 +3413,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-209"
+      "id": "b4-242"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2961,7 +3427,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-210"
+      "id": "b4-243"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2975,7 +3441,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-211"
+      "id": "b4-244"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -2989,7 +3455,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-212"
+      "id": "b4-245"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3003,7 +3469,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-213"
+      "id": "b4-246"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3017,7 +3483,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-214"
+      "id": "b4-247"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3031,7 +3497,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-215"
+      "id": "funbox-248"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3045,7 +3511,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-216"
+      "id": "funbox-249"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3059,7 +3525,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-217"
+      "id": "funbox-250"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3073,7 +3539,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-218"
+      "id": "b4-251"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3087,7 +3553,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-219"
+      "id": "b4-252"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3101,7 +3567,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-220"
+      "id": "b4-253"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3115,7 +3581,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-221"
+      "id": "b4-254"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3129,7 +3595,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-222"
+      "id": "b4-255"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3143,7 +3609,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-223"
+      "id": "b4-256"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3157,7 +3623,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-224"
+      "id": "b4-257"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3171,7 +3637,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-225"
+      "id": "b4-258"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3185,7 +3651,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-226"
+      "id": "b4-259"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3199,7 +3665,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-227"
+      "id": "b4-260"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3213,7 +3679,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-228"
+      "id": "b4-261"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3227,7 +3693,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-229"
+      "id": "b4-262"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3241,7 +3707,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-230"
+      "id": "funbox-263"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3255,7 +3721,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-231"
+      "id": "funbox-264"
     },
     {
       "source": "Funbox門市G3 (2026-3、4月)",
@@ -3269,7 +3735,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-232"
+      "id": "funbox-265"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3283,7 +3749,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-233"
+      "id": "b4-266"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3297,7 +3763,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-234"
+      "id": "b4-267"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3311,7 +3777,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-235"
+      "id": "b4-268"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3325,7 +3791,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-236"
+      "id": "b4-269"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3339,7 +3805,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-237"
+      "id": "b4-270"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3353,7 +3819,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-238"
+      "id": "b4-271"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3367,7 +3833,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-239"
+      "id": "b4-272"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3381,7 +3847,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-240"
+      "id": "b4-273"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3395,7 +3861,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-241"
+      "id": "b4-274"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3409,7 +3875,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-242"
+      "id": "b4-275"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3423,7 +3889,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-243"
+      "id": "b4-276"
     },
     {
       "source": "B4合作據點G3 (2026-3、4月)",
@@ -3437,7 +3903,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-244"
+      "id": "b4-277"
     },
     {
       "source": "B4合作據點G3 (2026-7、8月)",
@@ -3451,7 +3917,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-245"
+      "id": "b4-278"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3465,7 +3931,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-246"
+      "id": "b4-279"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3479,7 +3945,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-247"
+      "id": "b4-280"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3493,7 +3959,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-248"
+      "id": "b4-281"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3507,7 +3973,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-249"
+      "id": "b4-282"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3521,7 +3987,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-250"
+      "id": "b4-283"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3535,7 +4001,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-251"
+      "id": "b4-284"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3549,7 +4015,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-252"
+      "id": "b4-285"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3563,7 +4029,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-253"
+      "id": "b4-286"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -3577,7 +4043,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-254"
+      "id": "funbox-287"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3591,7 +4057,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-255"
+      "id": "b4-288"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3605,7 +4071,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-256"
+      "id": "b4-289"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3619,7 +4085,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-257"
+      "id": "b4-290"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3633,7 +4099,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-258"
+      "id": "b4-291"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3647,7 +4113,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-259"
+      "id": "b4-292"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3661,7 +4127,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-260"
+      "id": "b4-293"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3675,7 +4141,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-261"
+      "id": "b4-294"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3689,7 +4155,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-262"
+      "id": "b4-295"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3703,7 +4169,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-263"
+      "id": "b4-296"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3717,7 +4183,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-264"
+      "id": "b4-297"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3731,7 +4197,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-265"
+      "id": "b4-298"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3745,7 +4211,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-266"
+      "id": "b4-299"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3759,7 +4225,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-267"
+      "id": "b4-300"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3773,7 +4239,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-268"
+      "id": "b4-301"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3787,7 +4253,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-269"
+      "id": "b4-302"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3801,7 +4267,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-270"
+      "id": "b4-303"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3815,7 +4281,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-271"
+      "id": "b4-304"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3829,7 +4295,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-272"
+      "id": "b4-305"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3843,7 +4309,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-273"
+      "id": "b4-306"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3857,7 +4323,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-274"
+      "id": "b4-307"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3871,7 +4337,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-275"
+      "id": "b4-308"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3885,7 +4351,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-276"
+      "id": "b4-309"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3899,7 +4365,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-277"
+      "id": "b4-310"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3913,7 +4379,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-278"
+      "id": "b4-311"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3927,7 +4393,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-279"
+      "id": "b4-312"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3941,7 +4407,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-280"
+      "id": "b4-313"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3955,7 +4421,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-281"
+      "id": "b4-314"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3969,7 +4435,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-282"
+      "id": "b4-315"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3983,7 +4449,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-283"
+      "id": "b4-316"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -3997,7 +4463,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-284"
+      "id": "b4-317"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4011,7 +4477,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-285"
+      "id": "b4-318"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4025,7 +4491,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-286"
+      "id": "b4-319"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4039,7 +4505,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-287"
+      "id": "b4-320"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4053,7 +4519,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-288"
+      "id": "b4-321"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4067,7 +4533,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-289"
+      "id": "b4-322"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4081,7 +4547,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-290"
+      "id": "b4-323"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4095,7 +4561,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-291"
+      "id": "b4-324"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4109,7 +4575,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-292"
+      "id": "b4-325"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4123,7 +4589,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-293"
+      "id": "b4-326"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4137,7 +4603,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-294"
+      "id": "b4-327"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4151,7 +4617,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-295"
+      "id": "b4-328"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4165,7 +4631,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-296"
+      "id": "b4-329"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4179,7 +4645,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-297"
+      "id": "b4-330"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4193,7 +4659,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-298"
+      "id": "b4-331"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4207,7 +4673,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-299"
+      "id": "b4-332"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4221,7 +4687,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-300"
+      "id": "b4-333"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4235,7 +4701,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-301"
+      "id": "b4-334"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4249,7 +4715,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-302"
+      "id": "b4-335"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4263,7 +4729,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-303"
+      "id": "b4-336"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4277,7 +4743,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-304"
+      "id": "b4-337"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4291,7 +4757,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-305"
+      "id": "b4-338"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4305,7 +4771,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-306"
+      "id": "b4-339"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4319,7 +4785,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-307"
+      "id": "b4-340"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4333,7 +4799,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-308"
+      "id": "b4-341"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4347,7 +4813,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-309"
+      "id": "b4-342"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4361,7 +4827,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-310"
+      "id": "b4-343"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4375,7 +4841,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-311"
+      "id": "b4-344"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4389,7 +4855,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-312"
+      "id": "b4-345"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4403,7 +4869,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-313"
+      "id": "b4-346"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4417,7 +4883,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-314"
+      "id": "b4-347"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4431,7 +4897,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-315"
+      "id": "b4-348"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4445,7 +4911,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-316"
+      "id": "b4-349"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4459,7 +4925,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-317"
+      "id": "b4-350"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4473,7 +4939,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-318"
+      "id": "b4-351"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4487,7 +4953,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-319"
+      "id": "b4-352"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4501,7 +4967,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-320"
+      "id": "b4-353"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4515,7 +4981,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-321"
+      "id": "b4-354"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4529,7 +4995,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-322"
+      "id": "b4-355"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4543,7 +5009,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-323"
+      "id": "b4-356"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4557,7 +5023,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-324"
+      "id": "b4-357"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4571,7 +5037,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-325"
+      "id": "b4-358"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4585,7 +5051,7 @@
       "registrationMethod": "現場報名",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-326"
+      "id": "b4-359"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4599,7 +5065,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-327"
+      "id": "b4-360"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4613,7 +5079,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-328"
+      "id": "b4-361"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4627,7 +5093,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-329"
+      "id": "b4-362"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4641,7 +5107,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-330"
+      "id": "b4-363"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4655,7 +5121,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-331"
+      "id": "b4-364"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4669,7 +5135,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-332"
+      "id": "b4-365"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4683,7 +5149,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-333"
+      "id": "b4-366"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4697,7 +5163,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-334"
+      "id": "b4-367"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4711,7 +5177,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-335"
+      "id": "b4-368"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4725,7 +5191,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-336"
+      "id": "b4-369"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4739,7 +5205,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-337"
+      "id": "b4-370"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4753,7 +5219,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-338"
+      "id": "b4-371"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4767,7 +5233,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-339"
+      "id": "b4-372"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4781,7 +5247,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-340"
+      "id": "b4-373"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4795,7 +5261,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-341"
+      "id": "b4-374"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4809,7 +5275,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-342"
+      "id": "b4-375"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4823,7 +5289,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-343"
+      "id": "b4-376"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4837,7 +5303,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-344"
+      "id": "b4-377"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4851,7 +5317,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-345"
+      "id": "b4-378"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4865,7 +5331,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-346"
+      "id": "b4-379"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4879,7 +5345,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-347"
+      "id": "b4-380"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4893,7 +5359,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-348"
+      "id": "b4-381"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4907,7 +5373,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-349"
+      "id": "b4-382"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4921,7 +5387,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-350"
+      "id": "b4-383"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4935,7 +5401,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-351"
+      "id": "b4-384"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4949,7 +5415,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-352"
+      "id": "b4-385"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4963,7 +5429,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-353"
+      "id": "b4-386"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4977,7 +5443,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-354"
+      "id": "b4-387"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -4991,7 +5457,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-355"
+      "id": "b4-388"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -5005,7 +5471,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-356"
+      "id": "funbox-389"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5019,7 +5485,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-357"
+      "id": "b4-390"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5033,7 +5499,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-358"
+      "id": "b4-391"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5047,7 +5513,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-359"
+      "id": "b4-392"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5061,7 +5527,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-360"
+      "id": "b4-393"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5075,7 +5541,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-361"
+      "id": "b4-394"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5089,7 +5555,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-362"
+      "id": "b4-395"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5103,7 +5569,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-363"
+      "id": "b4-396"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5117,7 +5583,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-364"
+      "id": "b4-397"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5131,7 +5597,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-365"
+      "id": "b4-398"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5145,7 +5611,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-366"
+      "id": "b4-399"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5159,7 +5625,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-367"
+      "id": "b4-400"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5173,7 +5639,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-368"
+      "id": "b4-401"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5187,7 +5653,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-369"
+      "id": "b4-402"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5201,7 +5667,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-370"
+      "id": "b4-403"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5215,7 +5681,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-371"
+      "id": "b4-404"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5229,7 +5695,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-372"
+      "id": "b4-405"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5243,7 +5709,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-373"
+      "id": "b4-406"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5257,7 +5723,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-374"
+      "id": "b4-407"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5271,7 +5737,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-375"
+      "id": "b4-408"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5285,7 +5751,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-376"
+      "id": "b4-409"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5299,7 +5765,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-377"
+      "id": "b4-410"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5313,7 +5779,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-378"
+      "id": "b4-411"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5327,7 +5793,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-379"
+      "id": "b4-412"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5341,7 +5807,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-380"
+      "id": "b4-413"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5355,7 +5821,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-381"
+      "id": "b4-414"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5369,7 +5835,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-382"
+      "id": "b4-415"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5383,7 +5849,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-383"
+      "id": "b4-416"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5397,7 +5863,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-384"
+      "id": "b4-417"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5411,7 +5877,7 @@
       "registrationMethod": "電話",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-385"
+      "id": "b4-418"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5425,7 +5891,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-386"
+      "id": "b4-419"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5439,7 +5905,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-387"
+      "id": "b4-420"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5453,7 +5919,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-388"
+      "id": "b4-421"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5467,7 +5933,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-389"
+      "id": "b4-422"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5481,7 +5947,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-390"
+      "id": "b4-423"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5495,7 +5961,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-391"
+      "id": "b4-424"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5509,7 +5975,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-392"
+      "id": "b4-425"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5523,7 +5989,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-393"
+      "id": "b4-426"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5537,7 +6003,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-394"
+      "id": "b4-427"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5551,7 +6017,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-395"
+      "id": "b4-428"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5565,7 +6031,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-396"
+      "id": "b4-429"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5579,7 +6045,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-397"
+      "id": "b4-430"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5593,7 +6059,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-398"
+      "id": "b4-431"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5607,7 +6073,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-399"
+      "id": "b4-432"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5621,7 +6087,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-400"
+      "id": "b4-433"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5635,7 +6101,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-401"
+      "id": "b4-434"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5649,7 +6115,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-402"
+      "id": "b4-435"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -5663,7 +6129,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-403"
+      "id": "funbox-436"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -5677,7 +6143,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "funbox-404"
+      "id": "funbox-437"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5691,7 +6157,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-405"
+      "id": "b4-438"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5705,7 +6171,7 @@
       "registrationMethod": "現場報名",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-406"
+      "id": "b4-439"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5719,7 +6185,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-407"
+      "id": "b4-440"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5733,7 +6199,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-408"
+      "id": "b4-441"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5747,7 +6213,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-409"
+      "id": "b4-442"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5761,7 +6227,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-410"
+      "id": "b4-443"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5775,7 +6241,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-411"
+      "id": "b4-444"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5789,7 +6255,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-412"
+      "id": "b4-445"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5803,7 +6269,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-413"
+      "id": "b4-446"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5817,7 +6283,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-414"
+      "id": "b4-447"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5831,7 +6297,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-415"
+      "id": "b4-448"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5845,7 +6311,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-416"
+      "id": "b4-449"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5859,7 +6325,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-417"
+      "id": "b4-450"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5873,7 +6339,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-418"
+      "id": "b4-451"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5887,7 +6353,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-419"
+      "id": "b4-452"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5901,7 +6367,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-420"
+      "id": "b4-453"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5915,7 +6381,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-421"
+      "id": "b4-454"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5929,7 +6395,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-422"
+      "id": "b4-455"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5943,7 +6409,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-423"
+      "id": "b4-456"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5957,7 +6423,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-424"
+      "id": "b4-457"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5971,7 +6437,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-425"
+      "id": "b4-458"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5985,7 +6451,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-426"
+      "id": "b4-459"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -5999,7 +6465,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-427"
+      "id": "b4-460"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6013,7 +6479,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-428"
+      "id": "b4-461"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6027,7 +6493,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-429"
+      "id": "b4-462"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6041,7 +6507,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-430"
+      "id": "b4-463"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6055,7 +6521,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-431"
+      "id": "b4-464"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6069,7 +6535,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-432"
+      "id": "b4-465"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6083,7 +6549,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-433"
+      "id": "b4-466"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6097,7 +6563,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-434"
+      "id": "b4-467"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6111,7 +6577,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-435"
+      "id": "b4-468"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6125,7 +6591,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-436"
+      "id": "b4-469"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -6139,7 +6605,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-437"
+      "id": "funbox-470"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -6153,7 +6619,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-438"
+      "id": "funbox-471"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -6167,7 +6633,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-439"
+      "id": "funbox-472"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -6181,7 +6647,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-440"
+      "id": "funbox-473"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6195,7 +6661,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-441"
+      "id": "b4-474"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6209,7 +6675,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-442"
+      "id": "b4-475"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6223,7 +6689,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-443"
+      "id": "b4-476"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6237,7 +6703,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-444"
+      "id": "b4-477"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6251,7 +6717,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-445"
+      "id": "b4-478"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6265,7 +6731,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-446"
+      "id": "b4-479"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6279,7 +6745,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-447"
+      "id": "b4-480"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6293,7 +6759,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-448"
+      "id": "b4-481"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6307,7 +6773,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-449"
+      "id": "b4-482"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6321,7 +6787,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-450"
+      "id": "b4-483"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6335,7 +6801,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-451"
+      "id": "b4-484"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6349,7 +6815,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-452"
+      "id": "b4-485"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6363,7 +6829,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-453"
+      "id": "b4-486"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6377,7 +6843,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-454"
+      "id": "b4-487"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6391,7 +6857,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-455"
+      "id": "b4-488"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6405,7 +6871,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-456"
+      "id": "b4-489"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6419,7 +6885,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-457"
+      "id": "b4-490"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6433,7 +6899,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-458"
+      "id": "b4-491"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6447,7 +6913,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-459"
+      "id": "b4-492"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6461,7 +6927,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-460"
+      "id": "b4-493"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6475,7 +6941,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-461"
+      "id": "b4-494"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6489,7 +6955,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-462"
+      "id": "b4-495"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6503,7 +6969,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-463"
+      "id": "b4-496"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6517,7 +6983,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-464"
+      "id": "b4-497"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6531,7 +6997,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-465"
+      "id": "b4-498"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6545,7 +7011,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-466"
+      "id": "b4-499"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6559,7 +7025,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-467"
+      "id": "b4-500"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6573,7 +7039,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-468"
+      "id": "b4-501"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6587,7 +7053,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-469"
+      "id": "b4-502"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6601,7 +7067,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-470"
+      "id": "b4-503"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6615,7 +7081,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-471"
+      "id": "b4-504"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6629,7 +7095,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-472"
+      "id": "b4-505"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6643,7 +7109,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-473"
+      "id": "b4-506"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6657,7 +7123,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-474"
+      "id": "b4-507"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6671,7 +7137,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-475"
+      "id": "b4-508"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6685,7 +7151,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-476"
+      "id": "b4-509"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6699,7 +7165,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-477"
+      "id": "b4-510"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6713,7 +7179,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-478"
+      "id": "b4-511"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6727,7 +7193,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-479"
+      "id": "b4-512"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6741,7 +7207,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-480"
+      "id": "b4-513"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6755,7 +7221,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-481"
+      "id": "b4-514"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6769,7 +7235,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-482"
+      "id": "b4-515"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6783,7 +7249,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-483"
+      "id": "b4-516"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6797,7 +7263,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-484"
+      "id": "b4-517"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6811,7 +7277,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-485"
+      "id": "b4-518"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6825,7 +7291,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-486"
+      "id": "b4-519"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6839,7 +7305,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-487"
+      "id": "b4-520"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6853,7 +7319,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-488"
+      "id": "b4-521"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6867,7 +7333,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-489"
+      "id": "b4-522"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6881,7 +7347,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-490"
+      "id": "b4-523"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6895,7 +7361,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-491"
+      "id": "b4-524"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6909,7 +7375,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-492"
+      "id": "b4-525"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6923,7 +7389,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-493"
+      "id": "b4-526"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6937,7 +7403,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-494"
+      "id": "b4-527"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6951,7 +7417,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-495"
+      "id": "b4-528"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6965,7 +7431,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-496"
+      "id": "b4-529"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -6979,7 +7445,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-497"
+      "id": "funbox-530"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -6993,7 +7459,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-498"
+      "id": "b4-531"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7007,7 +7473,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-499"
+      "id": "b4-532"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7021,7 +7487,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-500"
+      "id": "b4-533"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7035,7 +7501,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-501"
+      "id": "b4-534"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7049,7 +7515,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-502"
+      "id": "b4-535"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7063,7 +7529,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-503"
+      "id": "b4-536"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7077,7 +7543,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-504"
+      "id": "b4-537"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7091,7 +7557,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-505"
+      "id": "b4-538"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7105,7 +7571,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-506"
+      "id": "b4-539"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7119,7 +7585,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-507"
+      "id": "b4-540"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7133,7 +7599,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-508"
+      "id": "b4-541"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7147,7 +7613,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-509"
+      "id": "b4-542"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7161,7 +7627,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-510"
+      "id": "b4-543"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7175,7 +7641,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-511"
+      "id": "b4-544"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7189,7 +7655,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-512"
+      "id": "b4-545"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7203,7 +7669,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-513"
+      "id": "b4-546"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7217,7 +7683,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-514"
+      "id": "b4-547"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7231,7 +7697,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-515"
+      "id": "b4-548"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7245,7 +7711,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-516"
+      "id": "b4-549"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7259,7 +7725,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-517"
+      "id": "b4-550"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7273,7 +7739,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-518"
+      "id": "b4-551"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7287,7 +7753,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-519"
+      "id": "b4-552"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7301,7 +7767,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-520"
+      "id": "b4-553"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7315,7 +7781,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-521"
+      "id": "b4-554"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7329,7 +7795,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-522"
+      "id": "b4-555"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7343,7 +7809,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-523"
+      "id": "b4-556"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7357,7 +7823,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-524"
+      "id": "b4-557"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7371,7 +7837,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-525"
+      "id": "b4-558"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7385,7 +7851,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-526"
+      "id": "b4-559"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7399,7 +7865,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-527"
+      "id": "b4-560"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7413,7 +7879,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-528"
+      "id": "b4-561"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7427,7 +7893,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-529"
+      "id": "b4-562"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7441,7 +7907,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-530"
+      "id": "b4-563"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7455,7 +7921,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-531"
+      "id": "b4-564"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7469,7 +7935,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-532"
+      "id": "b4-565"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7483,7 +7949,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-533"
+      "id": "b4-566"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7497,7 +7963,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-534"
+      "id": "b4-567"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -7511,7 +7977,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-535"
+      "id": "funbox-568"
     },
     {
       "source": "Funbox門市G3 (2026-11、12月)",
@@ -7525,7 +7991,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "funbox-536"
+      "id": "funbox-569"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7539,7 +8005,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-537"
+      "id": "b4-570"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7553,7 +8019,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-538"
+      "id": "b4-571"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7567,7 +8033,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-539"
+      "id": "b4-572"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7581,7 +8047,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-540"
+      "id": "b4-573"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7595,7 +8061,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-541"
+      "id": "b4-574"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7609,7 +8075,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-542"
+      "id": "b4-575"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7623,7 +8089,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-543"
+      "id": "b4-576"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7637,7 +8103,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-544"
+      "id": "b4-577"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7651,7 +8117,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-545"
+      "id": "b4-578"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7665,7 +8131,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-546"
+      "id": "b4-579"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7679,7 +8145,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-547"
+      "id": "b4-580"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7693,7 +8159,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-548"
+      "id": "b4-581"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7707,7 +8173,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-549"
+      "id": "b4-582"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7721,7 +8187,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-550"
+      "id": "b4-583"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7735,7 +8201,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-551"
+      "id": "b4-584"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7749,7 +8215,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-552"
+      "id": "b4-585"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7763,7 +8229,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-553"
+      "id": "b4-586"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7777,7 +8243,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-554"
+      "id": "b4-587"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7791,7 +8257,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-555"
+      "id": "b4-588"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7805,7 +8271,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-556"
+      "id": "b4-589"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7819,7 +8285,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-557"
+      "id": "b4-590"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7833,7 +8299,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-558"
+      "id": "b4-591"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7847,7 +8313,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-559"
+      "id": "b4-592"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7861,7 +8327,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-560"
+      "id": "b4-593"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7875,7 +8341,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-561"
+      "id": "b4-594"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7889,7 +8355,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-562"
+      "id": "b4-595"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7903,7 +8369,7 @@
       "registrationMethod": "門市社群",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-563"
+      "id": "b4-596"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7917,7 +8383,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-564"
+      "id": "b4-597"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7931,7 +8397,7 @@
       "registrationMethod": "現場",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-565"
+      "id": "b4-598"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7945,7 +8411,7 @@
       "registrationMethod": "皆可",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-566"
+      "id": "b4-599"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7959,7 +8425,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-567"
+      "id": "b4-600"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7973,7 +8439,7 @@
       "registrationMethod": "門市社群",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-568"
+      "id": "b4-601"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -7987,7 +8453,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-569"
+      "id": "b4-602"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8001,7 +8467,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-570"
+      "id": "b4-603"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8015,7 +8481,7 @@
       "registrationMethod": "電話",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-571"
+      "id": "b4-604"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8029,7 +8495,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-572"
+      "id": "b4-605"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8043,7 +8509,7 @@
       "registrationMethod": "線上",
       "category": "通常 (6~12歲)",
       "notes": "",
-      "id": "b4-573"
+      "id": "b4-606"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8057,7 +8523,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-574"
+      "id": "b4-607"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8071,7 +8537,7 @@
       "registrationMethod": "皆可",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-575"
+      "id": "b4-608"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8085,7 +8551,7 @@
       "registrationMethod": "現場",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-576"
+      "id": "b4-609"
     },
     {
       "source": "B4合作據點G3 (2026-11、12月)",
@@ -8099,7 +8565,7 @@
       "registrationMethod": "線上",
       "category": "公開 (6歲以上)",
       "notes": "",
-      "id": "b4-577"
+      "id": "b4-610"
     }
   ]
 }
