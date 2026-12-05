@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -8454,48 +8454,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-602"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "玖零玩具",
-      "phone": "06-220-8911",
-      "address": "台南市中西區民權路一段1號",
-      "city": "台南市",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-603"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "Bruce桌遊空間-左營店",
-      "phone": "0905 328 785",
-      "address": "高雄市左營區孟子路288號2樓",
-      "city": "高雄市",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "capacity": 64,
-      "registrationMethod": "電話",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-604"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "友得玩玩具行",
-      "phone": "05-268-3124",
-      "address": "嘉義市西區健康十街297號",
-      "city": "嘉義市",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-605"
     }
   ]
 }
