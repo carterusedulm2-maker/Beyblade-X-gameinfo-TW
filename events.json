@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -7348,48 +7348,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-523"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "孩子玩伴-香山店",
-      "phone": "(03)035309900",
-      "address": "新竹市香山區牛埔東路188號",
-      "city": "新竹市",
-      "date": "2026-12-08",
-      "time": "19:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-524"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "無限魂玩具社",
-      "phone": "04-24823381",
-      "address": "台中市大里區東明路175巷27弄5號",
-      "city": "台中市",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "capacity": 48,
-      "registrationMethod": "門市社群",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-525"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "凹屋",
-      "phone": "915687779",
-      "address": "高雄市苓雅區新光路72號3樓",
-      "city": "高雄市",
-      "date": "2026-12-08",
-      "time": "20:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-526"
     }
   ]
 }
