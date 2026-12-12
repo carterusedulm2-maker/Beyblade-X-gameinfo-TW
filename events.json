@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -7152,20 +7152,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-509"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "多米文化廣場（阿蓮店",
-      "phone": "972506976",
-      "address": "高雄市阿蓮區中正路483號",
-      "city": "高雄市",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-510"
     }
   ]
 }
