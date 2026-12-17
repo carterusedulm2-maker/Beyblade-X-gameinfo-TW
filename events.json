@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -5976,76 +5976,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-425"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "瑪利玩具",
-      "phone": "03-3806139",
-      "address": "桃園市大溪區員林路二段358號",
-      "city": "桃園市",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "capacity": 32,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-426"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "玩具e哥桃園三民店",
-      "phone": "03-2727726",
-      "address": "桃園市桃園區三民路三段448-1號1F",
-      "city": "桃園市",
-      "date": "2026-12-16",
-      "time": "18:00",
-      "capacity": 24,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-427"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "玩具貓模型店",
-      "phone": "(07)621-4940",
-      "address": "高雄市岡山區岡山路１９９號",
-      "city": "高雄市",
-      "date": "2026-12-16",
-      "time": "19:30",
-      "capacity": 32,
-      "registrationMethod": "皆可",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-428"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "RIRICO",
-      "phone": "986948303",
-      "address": "臺中市北屯區東光里北屯路288號B1",
-      "city": "台中市",
-      "date": "2026-12-16",
-      "time": "19:30",
-      "capacity": 48,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-429"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "漢謚玩具社",
-      "phone": "915687779",
-      "address": "高雄市苓雅區人和里中華四路244號2 樓",
-      "city": "高雄市",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-430"
     }
   ]
 }
