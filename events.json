@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -4772,48 +4772,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-339"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "蒙面加菲貓玩具店",
-      "phone": "918087752",
-      "address": "台北市內湖區港華街89號",
-      "city": "台北市",
-      "date": "2026-12-25",
-      "time": "14:00",
-      "capacity": 32,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-340"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "玩具e哥-雲林虎尾店",
-      "phone": "05-7706615",
-      "address": "雲林縣虎尾鎮立德路6號",
-      "city": "雲林縣",
-      "date": "2026-12-25",
-      "time": "14:00",
-      "capacity": 16,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-341"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "多米文化廣場（阿蓮店",
-      "phone": "972506976",
-      "address": "高雄市阿蓮區中正路483號",
-      "city": "高雄市",
-      "date": "2026-12-25",
-      "time": "20:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-342"
     }
   ]
 }
