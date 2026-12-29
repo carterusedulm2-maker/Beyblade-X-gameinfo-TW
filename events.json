@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -3998,34 +3998,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-284"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "新莊佳瑪TOY WORLD",
-      "phone": "02-7730-9506",
-      "address": "新北市新莊區幸福路763號3樓",
-      "city": "新北市",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "capacity": 16,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-285"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "松梅桌遊舖",
-      "phone": "955276174",
-      "address": "高雄市苓雅區自強三路2號3F",
-      "city": "高雄市",
-      "date": "2026-12-28",
-      "time": "20:00",
-      "capacity": 24,
-      "registrationMethod": "現場",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-286"
     }
   ]
 }
