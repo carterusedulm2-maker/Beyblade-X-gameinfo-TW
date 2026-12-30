@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "sources": [
     {
       "name": "Funbox門市G3 (2026-3、4月)",
@@ -3970,34 +3970,6 @@
       "category": "公開 (6歲以上)",
       "notes": "",
       "id": "b4-282"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "孩子玩伴-香山店",
-      "phone": "(03)035309900",
-      "address": "新竹市香山區牛埔東路188號",
-      "city": "新竹市",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "capacity": 16,
-      "registrationMethod": "線上",
-      "category": "通常 (6~12歲)",
-      "notes": "",
-      "id": "b4-283"
-    },
-    {
-      "source": "B4合作據點G3 (2026-11、12月)",
-      "storeName": "怪獸電玩",
-      "phone": "0902297207",
-      "address": "新北市永和區中山路一段146號",
-      "city": "新北市",
-      "date": "2026-12-29",
-      "time": "22:00",
-      "capacity": 32,
-      "registrationMethod": "現場",
-      "category": "公開 (6歲以上)",
-      "notes": "",
-      "id": "b4-284"
     }
   ]
 }
